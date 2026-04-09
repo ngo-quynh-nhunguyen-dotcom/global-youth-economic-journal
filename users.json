@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "username": "manager",
+    "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "web_manager",
+    "name": "Alex Morgan",
+    "email": "manager@gyej.org",
+    "avatar": "AM"
+  },
+  {
+    "id": "2",
+    "username": "publisher",
+    "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "publisher",
+    "name": "Jordan Chen",
+    "email": "publisher@gyej.org",
+    "avatar": "JC"
+  },
+  {
+    "id": "dfa9989a-110a-4e6e-917f-7ce61e8eb370",
+    "username": "Claire",
+    "password": "$2a$10$qU/HyjUk3T2pjnPpiSVT4OUxnUfoeZPxieGvOPk0YGHvYyZ3SpQ/u",
+    "role": "web_manager",
+    "name": "Claire Nguyen",
+    "email": "Claire.nguyen0506@gmail.com",
+    "avatar": "CL"
+  }
+]

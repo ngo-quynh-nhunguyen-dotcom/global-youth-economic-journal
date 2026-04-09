@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "title": "Spring Economic Outlook",
+    "subtitle": "Week of April 7, 2026",
+    "description": "This week we examine the shifting tides of global youth employment, green investment surges, and the digital economy's expanding footprint in the Global South.",
+    "coverImage": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "date": "2026-04-07",
+    "articleIds": ["1", "2"],
+    "status": "published",
+    "createdAt": "2026-04-07T08:00:00Z"
+  },
+  {
+    "id": "2",
+    "title": "Digital Finance & Inclusion",
+    "subtitle": "Week of March 31, 2026",
+    "description": "A deep dive into central bank digital currencies, crypto regulation, and how youth-led fintech startups are bridging the gap for the world's unbanked populations.",
+    "coverImage": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=800&q=80",
+    "date": "2026-03-31",
+    "articleIds": ["2"],
+    "status": "published",
+    "createdAt": "2026-03-31T08:00:00Z"
+  }
+]

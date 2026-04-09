@@ -1,0 +1,53 @@
+[
+  {
+    "id": "1",
+    "title": "Youth Entrepreneurs Reshaping Emerging Markets",
+    "description": "Host Alex Morgan sits down with two young founders from Lagos and Jakarta to discuss how digital platforms are enabling the next wave of economic transformation across the Global South.",
+    "host": "Alex Morgan",
+    "guests": "Amara Diallo, Rafi Santoso",
+    "duration": "42 min",
+    "episode": 8,
+    "season": 1,
+    "date": "2026-04-03",
+    "thumbnail": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=400&q=80",
+    "embedUrl": "",
+    "spotifyUrl": "",
+    "appleUrl": "",
+    "status": "published",
+    "createdAt": "2026-04-03T10:00:00Z"
+  },
+  {
+    "id": "2",
+    "title": "Gen Z and the ESG Revolution",
+    "description": "Jordan Chen explores how Generation Z investors are fundamentally changing what it means to invest responsibly — and why traditional financial institutions are scrambling to catch up.",
+    "host": "Jordan Chen",
+    "guests": "Dr. Mei Lin, Prof. Samuel Eze",
+    "duration": "38 min",
+    "episode": 7,
+    "season": 1,
+    "date": "2026-03-27",
+    "thumbnail": "https://images.unsplash.com/photo-1590602847861-f45433d009a4?w=400&q=80",
+    "embedUrl": "",
+    "spotifyUrl": "",
+    "appleUrl": "",
+    "status": "published",
+    "createdAt": "2026-03-27T10:00:00Z"
+  },
+  {
+    "id": "3",
+    "title": "Central Bank Digital Currencies Explained",
+    "description": "A beginner-friendly deep dive into CBDCs — what they are, how they differ from crypto, and what they mean for the future of financial inclusion for young people worldwide.",
+    "host": "Alex Morgan",
+    "guests": "Claire Nguyen",
+    "duration": "31 min",
+    "episode": 6,
+    "season": 1,
+    "date": "2026-03-20",
+    "thumbnail": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=400&q=80",
+    "embedUrl": "",
+    "spotifyUrl": "",
+    "appleUrl": "",
+    "status": "published",
+    "createdAt": "2026-03-20T10:00:00Z"
+  }
+]

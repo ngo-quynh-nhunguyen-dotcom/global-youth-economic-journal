@@ -1,0 +1,44 @@
+[
+  {
+    "id": "rp-001",
+    "title": "Youth-Led Economic Policy: Evidence from Emerging Markets",
+    "authors": "Jordan Chen, Alex Morgan",
+    "abstract": "This paper examines the impact of youth participation in economic policy-making across 12 emerging market economies between 2018 and 2023. Using a mixed-methods approach combining survey data and case studies, we find that inclusive youth representation correlates with more adaptive fiscal policy responses and higher long-term growth trajectories.",
+    "journal": "Journal of Development Economics",
+    "year": "2024",
+    "category": "Development Economics",
+    "tags": ["Youth Policy", "Emerging Markets", "Fiscal Policy"],
+    "pdfUrl": "",
+    "doi": "",
+    "status": "published",
+    "createdAt": "2024-03-01T00:00:00.000Z"
+  },
+  {
+    "id": "rp-002",
+    "title": "Digital Currency Adoption and Financial Inclusion in Sub-Saharan Africa",
+    "authors": "Amara Diallo, Kwame Asante",
+    "abstract": "Central bank digital currencies (CBDCs) present a unique opportunity to expand financial inclusion across Sub-Saharan Africa, where traditional banking penetration remains below 35%. This paper models adoption scenarios under varying regulatory frameworks and mobile infrastructure assumptions.",
+    "journal": "African Economic Review",
+    "year": "2024",
+    "category": "Monetary Economics",
+    "tags": ["CBDC", "Financial Inclusion", "Africa"],
+    "pdfUrl": "",
+    "doi": "",
+    "status": "published",
+    "createdAt": "2024-05-15T00:00:00.000Z"
+  },
+  {
+    "id": "rp-003",
+    "title": "Green Bond Markets and Youth Investor Behaviour: A Behavioural Finance Perspective",
+    "authors": "Sofia Reyes, Marcus Huang",
+    "abstract": "This study investigates the decision-making patterns of millennial and Gen-Z investors in green bond markets across Europe and North America. Using experimental economics methods, we identify key psychological factors driving ESG-aligned investment choices and propose a framework for sustainable finance education.",
+    "journal": "Sustainable Finance Quarterly",
+    "year": "2025",
+    "category": "Behavioural Finance",
+    "tags": ["Green Bonds", "ESG", "Behavioural Finance", "Youth Investors"],
+    "pdfUrl": "",
+    "doi": "",
+    "status": "published",
+    "createdAt": "2025-01-20T00:00:00.000Z"
+  }
+]

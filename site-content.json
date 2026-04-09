@@ -1,0 +1,32 @@
+{
+  "about": {
+    "eyebrow": "Who We Are",
+    "title": "About Global Youth Economic Journal",
+    "intro": "A platform built by young economists, for the world — publishing rigorous research, bold commentary, and actionable insight on the forces shaping tomorrow's economy.",
+    "mission": "To amplify youth voices in global economic discourse — providing a credible, peer-informed platform where the next generation of economists can publish, debate, and lead.",
+    "globalReach": "With contributors and readers across 48 countries, GYEJ bridges perspectives from emerging markets and developed economies, fostering cross-cultural economic understanding.",
+    "editorialStandards": "Every article is reviewed for accuracy, depth, and relevance by our editorial team. We prioritize evidence-based analysis over opinion, and clarity over jargon.",
+    "storyParagraph1": "GYEJ was founded in 2024 by a group of economics students frustrated with the lack of accessible, youth-led platforms for serious economic research. What began as a newsletter among university friends has grown into a trusted publication read by students, professionals, and policymakers worldwide.",
+    "storyParagraph2": "We cover everything from macroeconomic trends and climate finance to entrepreneurship, digital currencies, and trade policy — always through the lens of what it means for the next generation.",
+    "storyParagraph3": "Our contributors come from over 30 universities across six continents, and we are committed to keeping all content free and open-access forever.",
+    "team": [
+      { "initials": "AM", "name": "Alex Morgan", "role": "Editor in Chief" },
+      { "initials": "JC", "name": "Jordan Chen", "role": "Lead Publisher" },
+      { "initials": "CN", "name": "Claire Nguyen", "role": "Web Manager" },
+      { "initials": "SP", "name": "Sam Park", "role": "Research Editor" }
+    ]
+  },
+  "contact": {
+    "email": "editor@gyej.org",
+    "submissionsEmail": "submissions@gyej.org",
+    "twitter": "@GYEJ_Journal",
+    "linkedin": "linkedin.com/company/gyej",
+    "address": "Global Youth Economic Journal\nInternational Youth Research Network\nOnline Publication"
+  },
+  "hero": {
+    "tagline": "Where Youth Shape the Economic Narrative",
+    "description": "Rigorous analysis, bold ideas, and forward-thinking research from the next generation of economists, policymakers, and entrepreneurs worldwide.",
+    "statCountries": "48",
+    "statReaders": "12K+"
+  }
+}

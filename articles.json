@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "title": "The Future of Youth Entrepreneurship in Emerging Markets",
+    "excerpt": "Examining how young entrepreneurs are reshaping economic landscapes across Southeast Asia, Africa, and Latin America through innovation and digital platforms.",
+    "content": "Young entrepreneurs aged 18-30 are driving unprecedented economic transformation across emerging markets...",
+    "category": "Entrepreneurship",
+    "author": "Jordan Chen",
+    "authorId": "2",
+    "status": "published",
+    "featured": true,
+    "publishedAt": "2026-04-01T10:00:00Z",
+    "createdAt": "2026-03-28T09:00:00Z",
+    "tags": [
+      "entrepreneurship",
+      "emerging markets",
+      "youth",
+      "innovation"
+    ],
+    "readTime": 8,
+    "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80",
+    "region": "asia-pacific"
+  },
+  {
+    "id": "2",
+    "title": "Climate Finance: How Gen Z is Redirecting Capital Flows",
+    "excerpt": "A deep analysis of how Generation Z investors are influencing ESG portfolios and green bond markets worldwide.",
+    "content": "Generation Z investors, now entering the workforce and accumulating capital, are fundamentally altering...",
+    "category": "Finance",
+    "author": "Jordan Chen",
+    "authorId": "2",
+    "status": "published",
+    "featured": false,
+    "publishedAt": "2026-03-25T14:00:00Z",
+    "createdAt": "2026-03-22T10:00:00Z",
+    "tags": [
+      "climate finance",
+      "ESG",
+      "Gen Z",
+      "green bonds"
+    ],
+    "readTime": 1,
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    "region": "europe"
+  },
+  {
+    "id": "3",
+    "title": "Digital Currencies and Youth Financial Inclusion",
+    "excerpt": "How central bank digital currencies and crypto ecosystems are providing banking access to unbanked youth populations globally.",
+    "content": "With over 1.4 billion people globally lacking access to formal financial services...",
+    "category": "Digital Economy",
+    "author": "Jordan Chen",
+    "authorId": "2",
+    "status": "draft",
+    "featured": false,
+    "publishedAt": null,
+    "createdAt": "2026-04-05T11:00:00Z",
+    "tags": [
+      "CBDC",
+      "crypto",
+      "financial inclusion",
+      "digital economy"
+    ],
+    "readTime": 7
+  },
+  {
+    "id": "bedfa33a-f9e4-4008-b5de-6bbfd6b69950",
+    "title": "Social Experiment",
+    "excerpt": "",
+    "content": "kkk",
+    "category": "General",
+    "author": "Alex Morgan",
+    "authorId": "1",
+    "status": "published",
+    "featured": false,
+    "publishedAt": "2026-04-09T12:06:56.483Z",
+    "createdAt": "2026-04-09T12:06:56.483Z",
+    "tags": [],
+    "readTime": 1,
+    "image": null
+  }
+]
